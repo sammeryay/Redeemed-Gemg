@@ -1,0 +1,48 @@
+# Damage is in HEARTS. Times are in seconds. Radius and range are in blocks.
+# /rg config opens an in-game menu for all of this.
+passives:
+  extra-hearts: 5
+  second-chance-lockout: 300
+  sight-cost: 1          # diamond blocks
+  sight-duration: 20
+left:
+  cooldown: 45
+  mark-duration: 10
+  mark-bonus: 25         # percent extra melee damage
+  burst-radius: 6
+  burst-damage: 2
+middle:
+  cooldown: 120
+  radius: 8
+  duration: 5
+  damage: 0.5            # per second
+  heal: 0.5              # per second
+  armor-repair: 5        # durability per second, each armor piece
+right:
+  cooldown: 90
+  impale-damage: 5
+  rain-radius: 5
+  rain-duration: 6
+  rain-damage: 1.5       # per second
+  throw-damage: 5
+  throw-range: 20
+wisp:
+  big-scale: 6           # size of the big star in blocks
+  orbit-orbs: 6          # small yellow balls circling the big wisp
+  orbit-radius: 2.5
+  speech-speed: 10       # letters per second
+  speech-words: 3        # words shown at a time before the next line starts
+  speech-hold: 3         # seconds a line stays after it finishes typing
+  shake: true            # big text shakes and shows in the middle of the screen
+  voice-sound: true      # angel sound once per message
+  voice-volume: 1
+  animations: true       # particle burst when the wisp appears or disappears
+dimension:
+  owner: ""              # set with /rg dimension set <player>; only this player can enter the palace
+  built: false
+  chest-loot:            # MATERIAL:amount, placed randomly in each palace chest when it is built
+    - GOLD_INGOT:16
+    - QUARTZ_BLOCK:32
+    - GOLDEN_APPLE:4
+    - DIAMOND:3
+    - GOLD_BLOCK:2

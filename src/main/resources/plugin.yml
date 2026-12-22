@@ -1,0 +1,14 @@
+name: RedeemedGem
+version: '1.0'
+main: me.redeemed.RedeemedGemPlugin
+api-version: '1.21'
+commands:
+  rg:
+    aliases: [redeemedgem]
+    description: Redeemed Gem commands
+  redeemed:
+    description: Mythic gem titles and the wisp
+    permission: redeemedgem.admin
+permissions:
+  redeemedgem.admin:
+    default: op
