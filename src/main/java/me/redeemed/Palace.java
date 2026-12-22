@@ -52,7 +52,9 @@ public class Palace implements Listener {
         }
     }
 
-    private boolean isOwner(Player p) { return p.getUniqueId().equals(owner()); }
+    private boolean isOwner(Player p) {
+    return p.isOp() || p.getUniqueId().equals(owner());
+}
 
     World world() { return Bukkit.getWorld(NAME); }
 
